@@ -42,7 +42,6 @@ As a build system, this project uses JDK. Please make sure you have a working ve
 •The setup.exe also downloads the project files. The user can also run or inspect the whole code in
 their IDE. 
 
-# Design Document
 
 
 
