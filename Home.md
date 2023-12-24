@@ -6,8 +6,47 @@ The Syllabus System is an open-source project aimed at facilitating the syllabus
 # Announcements/Notes
 As a build system, this project uses JDK. Please make sure you have a working version of JDK 17 installed on your computer.
 
-THE SYLLABUS SYSTEM
-Buraya gitteki kodu tıklamalı koycaz örneğe bak
+# THE SYLLABUS SYSTEM
+[Syllabus System GitHub Page](https://github.com/egepelindag/SE-302-SYLLABUS-PROJECT---)
 
-Libraries Included in Source Code
-Örneğe bak  kodda poma bak dependencies
+# Libraries Included in Source Code
+[jackson](https://github.com/codehaus/jackson)
+
+[maven](https://github.com/apache/maven)
+
+[jupiter](https://github.com/douyu/jupiter)
+
+[JavaFX](https://github.com/sshahine/JFoenix)
+
+# Installation
+* Clone Syllabus System git repository
+
+`git init`
+
+`git clone https://github.com/egepelindag/SE-302-SYLLABUS-PROJECT---`
+
+`git clone –-recursive https://github.com/egepelindag/SE-302-SYLLABUS-PROJECT---`
+
+
+
+# Using  The Syllabus System Launcher
+
+•Download the [release](https://github.com/egepelindag/SE-302-SYLLABUS-PROJECT---/releases) form The Syllabus System Launcher Repository.
+
+•Double click the setup file and download it.
+
+•Select the directory where you downloaded The Syllabus System source.
+
+•Run the  .jar file, and the launcher will open.
+
+•The setup.exe also downloads the project files. The user can also run or inspect the whole code in
+their IDE. 
+
+# Design Document
+
+
+
+
+
+
+
