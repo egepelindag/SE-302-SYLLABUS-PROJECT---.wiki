@@ -42,7 +42,8 @@ As a build system, this project uses JDK. Please make sure you have a working ve
 •The setup.exe also downloads the project files. The user can also run or inspect the whole code in
 their IDE. 
 
-
+# IMPORTANT NOTE:
+•When user wants to run the code in IDE user must implement the jar file on project structure section in IDE.
 
 
 
